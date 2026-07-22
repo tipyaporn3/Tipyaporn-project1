@@ -1,0 +1,172 @@
+.header-content { 
+    font-family: "Mali", cursive;
+    margin-top: 20px;
+    margin-bottom: 10px;
+    color: #9c4dcc; 
+    background-color: #f7effa;     
+    padding: 60px 20px;
+    text-align: center;
+    border-radius: 30px;
+}
+.header-content h1 {
+    margin-bottom: 15px;
+}
+
+/*--------- ส่วน Contact info section ---------*/
+.contact-info-section {
+    font-family: "Mali", cursive;
+    flex: 1;
+}
+.info-card {
+    padding: 40px;
+    height: 100%;
+}
+.info-card h2 {
+    font-size: 1.8rem;
+    margin-bottom: 15px;
+}
+.divider {
+    border: none;
+    border-top: 3px solid #e1bee7;
+    margin-bottom: 30px;
+    width: 800px;
+    border-radius: 10px;
+}
+.info-item {
+    display: flex;
+    align-items: flex-start;
+    gap: 15px;
+    margin-bottom: 10px;
+}
+.info-icon {
+    font-size: 1.5rem;
+    position: relative;
+    top: -7px;
+}
+.info-hours {
+    background-color: #f7effa;
+    padding: 20px;
+    border-radius: 20px;
+    border-left: 5px solid #e1bee7;
+}
+
+/*--------- ส่วน Contact form ---------*/
+.contact-form {
+    font-family: "Mali", cursive;
+    width: 100%;
+    display: flex;
+    justify-content: center;  
+    margin-bottom: 30px;     
+}
+
+.form-card {
+    background-color: #ffffff;
+    padding: 40px;
+    border-radius: 20px;
+    box-shadow: 0 4px 25px rgba(106, 27, 154, 0.06); 
+    border: 1px solid #f1e2f5;
+    width: 100%;
+    max-width: 800px;              
+}
+.form-card h2 {
+    font-size: 1.8rem;
+    margin-bottom: 10px;
+}
+.subtitle {
+    color: #666666;
+    margin-bottom: 30px;
+}
+.group {
+    margin-bottom: 20px;
+}
+
+.group label {
+    display: block;
+    font-weight: bold;
+    margin-bottom: 8px;
+    font-size: 0.95rem;
+}
+
+.group input, .group textarea {
+    width: 100%;
+    padding: 12px 16px;
+    border: 1.5px solid #e1bee7;
+    border-radius: 8px;
+    font-size: 0.75rem;
+    background-color: #faf8fb;
+    outline: none;   
+    transition: all 0.3s ease;
+    resize: none;      
+}
+.group input:focus, .group textarea:focus {
+    background-color: #ffffff;
+    box-shadow: 0 0 8px rgba(106, 27, 154, 0.15);
+}
+.submit {
+    font-family: "Mali", cursive;
+    width: 100%;
+    padding: 14px;
+    background-color: gainsboro;
+    color: #ffffff;
+    border: none;
+    border-radius: 30px;
+    font-size: 1.1rem;
+    font-weight: bold;
+    cursor: pointer;              
+    box-shadow: 0 4px 15px rgba(106, 27, 154, 0.2);
+    transition: all 0.3s ease;
+}
+.submit:hover {
+    background-color: #9c4dcc;
+    transform: translateY(-2px);   
+    box-shadow: 0 6px 20px rgba(106, 27, 154, 0.3);
+}
+
+/*--------- ส่วน Map section ---------*/
+.map-section {
+    padding: 60px 20px 80px;        
+    background-color: #ffffff;
+    display: flex;
+    justify-content: center;
+}
+.map {
+    max-width: 1200px;             
+    width: 100%;
+    text-align: center;
+}
+
+.map h2 {
+    font-family: "Mali", cursive;
+    color: #9c4dcc;
+    font-size: 2rem;
+    margin-bottom: 15px;           
+}
+.divider-map {
+    border: none;
+    border-top: 3px solid #e1bee7;  
+    margin: 0 auto 40px;            
+    border-radius: 10px;
+    width: 500px;
+}
+
+/*------------------- Responsive -------------------*/
+@media screen and (max-width: 700px) { 
+    .divider {
+        width: 300px;         
+        max-width: 500px;   
+        min-width: 100px;     
+    }
+    .divider-map {               
+        max-width: 500px;   
+        min-width: 100px;
+        width: 300px; 
+    }
+    .form-card {
+    width: 90%;
+    max-width: 600px;              
+    }
+    .map iframe {
+        height: 300px;
+        width: auto;             
+    }
+}

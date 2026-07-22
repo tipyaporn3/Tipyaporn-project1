@@ -1,0 +1,336 @@
+/*--------- Font ---------*/
+.yuyu-regular {
+  font-family: "Yuyu", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+}
+.mali-regular {
+  font-family: "Mali", cursive;
+  font-weight: 400;
+  font-style: normal;
+}
+.mali-medium {
+  font-family: "Mali", cursive;
+  font-weight: 500;
+  font-style: normal;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/*--------- ส่วน header ---------*/
+header {
+    background-color: #f3e5f5; 
+    padding: 10px 40px; 
+    
+}
+.navbar {  
+    font-family: "Yuyu", sans-serif;
+    font-size: 30px;
+    display: flex;
+    justify-content: space-between; 
+    
+}
+.namelogo {
+    color: #a675c5;
+}
+#logo {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+#logo img {
+    width: auto;          
+    height: 120px;         
+    display: block;
+}
+.navbar ul {
+    display: flex;                 
+    gap: 25px; 
+    padding: 45px;                    
+    list-style: none;  
+    flex-wrap: wrap;             
+}
+.navbar ul li a {
+    display: inline-block;
+    padding: 10px 24px;            
+    background-color: #a675c5;     
+    color: #ffffff;                
+    text-decoration: none;       
+    font-weight: 600;
+    border-radius: 30px;         
+    transition: all 0.3s ease; 
+}
+.navbar ul li a:hover {
+    background-color: #9c4dcc;      
+    transform: translateY(-3px);    
+    box-shadow: 0 5px 15px rgba(106, 27, 154, 0.3); 
+}
+
+/*--------- ส่วน Hero section ---------*/
+.content {   
+    padding: 60px 40px;             
+    display: flex;
+    justify-content: center;
+    font-family: "Yuyu", sans-serif;
+    font-weight: 400;
+}
+.content-container {
+    max-width: 1200px;
+    width: 100%;
+    display: flex;                  
+    align-items: center;            
+    gap: 50px; 
+                         
+}
+.top-content {
+    flex: 1;                        
+}
+.top-content h1 {
+    font-size: 3rem;
+    color: #9c4dcc;                 
+    margin-bottom: 20px;
+    line-height: 1.2;
+}
+.top-content p {
+    font-size: 1.2rem;
+    color: #555555;
+    margin-bottom: 30px;
+    line-height: 1.6;
+    font-family: "Mali", cursive;
+    font-weight: 400;               
+}
+.menu-button {
+    display: inline-block;
+    padding: 14px 32px;
+    background-color: #a675c5;      
+    color: #ffffff;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 1.1rem;
+    border-radius: 30px;           
+    box-shadow: 0 4px 15px rgba(106, 27, 154, 0.2);
+    transition: all 0.3s ease;
+    font-family: "Mali", cursive;
+    
+}
+.menu-button:hover {
+    background-color: #9c4dcc;     
+    transform: translateY(-3px);    
+    box-shadow: 0 8px 20px rgba(106, 27, 154, 0.4);
+}
+.content-image {
+    flex: 1;                        
+}
+.content-image img {
+    width: 100%;                    
+    max-height: 400px;              
+    object-fit: cover;              
+    border-radius: 40px;           
+    box-shadow: 0 10px 25px rgba(106, 27, 154, 0.1);
+}
+
+/*--------- ส่วน Features section (จุดเด่นของร้าน) ---------*/
+.highlights {
+    background-color: #ffffff;   
+    padding: 80px 40px;
+    display: flex;
+    justify-content: center;
+}
+.highlights-container {
+    max-width: 1200px;
+    width: 100%;
+}
+.highlights h2 {
+    text-align: center;
+    font-size: 2.2rem;
+    color: #9c4dcc;               
+    margin-bottom: 50px;
+    font-family: "Mali", cursive;       
+}
+.card-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr); /* แบ่งการ์ดเป็น 3 คอลัมน์ ขนาดเท่าๆ กัน */
+    gap: 30px;     
+    font-family: "Mali", cursive;
+}
+.allcard {
+    background-color: #f3e5f5;      
+    padding: 40px 30px;
+    border-radius: 15px;            
+    text-align: center;             
+    border: 1px solid #9c4dcc;
+    transition: all 0.3s ease;
+}
+.allcard:hover {
+    transform: translateY(-8px);   
+    box-shadow: 0 10px 25px rgba(106, 27, 154, 0.12); 
+    background-color: #fcebff;     
+}
+.allcard img {
+    width: 100px;                    
+    height: 100px;
+    object-fit: contain;
+    margin-bottom: 20px; 
+    border-radius: 900px;            
+}
+.allcard h3 {
+    font-size: 1.4rem;
+    color: #9c4dcc;                
+    margin-bottom: 15px;
+}
+.allcard p {
+    font-size: 1rem;
+    color: black;
+    line-height: 1.6;       
+}
+
+/*--------- ส่วน Testimonials section (รีวิวลูกค้า) ---------*/
+.customer {
+    background-color: #fcebff;      
+    padding: 80px 40px;
+    display: flex;
+    justify-content: center;
+}
+.customer-container {
+    max-width: 1200px;
+    width: 100%;
+}
+.customer-container h2 {
+    font-family: "Mali", cursive; 
+    text-align: center;
+    font-size: 2rem;
+    color: #9c4dcc;                
+    margin-bottom: 40px;
+}
+.customer-container h4 {
+    margin-top: 10px;
+}
+.customer-container p {
+    margin-top: 10px;
+}
+.review img {
+    width: 100px;                    
+    height: 100px;
+    border-radius: 50px;  
+    
+}
+.review {
+    font-family: "Mali", cursive; 
+    margin-bottom: 20px;
+}
+
+/*--------- ส่วน CTA section ---------*/
+.invitation {
+    background-color: #ac6bd4;      
+    color: #ffffff;
+    font-family: "Mali", cursive;          
+    padding: 70px 40px;
+    display: flex;
+    justify-content: center;
+    text-align: center;
+
+}
+.invitation-container p {
+    margin: 10px;
+}
+.invitation-container a {
+    display: inline-block;
+    padding: 14px 36px;
+    background-color: #ffffff;      
+    color: #6a1b9a;                
+    text-decoration: none;          
+    font-weight: bold;
+    font-size: 1.1rem;
+    border-radius: 30px;            
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+    transition: all 0.3s ease;
+}
+.invitation-container a:hover {
+    background-color: #fcebff;      
+    transform: translateY(-4px);   
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.35);
+}
+
+/*--------- ส่วน Footer ---------*/
+footer {
+    background-color: #B5B9F0;     
+    padding: 60px 40px 20px;       
+    display: flex;
+    flex-direction: column;   
+    align-items: center;
+}
+footer data {
+    max-width: 1200px;
+    width: 100%;
+    display: flex;                  
+    justify-content: space-between;
+    gap: 40px;
+    border-bottom: 1px solid #444444; 
+}
+.info h3 {
+    font-family: "Yuyu", sans-serif;
+    font-size: 2rem;
+    margin-bottom: 15px;
+}
+.info p {
+    font-family: "Mali", cursive;
+    line-height: 1.8;            
+    margin-bottom: 8px;
+}
+.social h4 {
+    font-family: "Mali", cursive;
+    font-size: 1.1rem;
+    margin-bottom: 15px;
+}
+.social-links {
+    font-family: "Yuyu", sans-serif;
+    display: flex;                  
+    gap: 15px;                     
+}
+.social-links a {
+    display: inline-block;
+    color: #ffffff;
+    text-decoration: none;
+    background-color: #6a1b9a;    
+    padding: 10px 20px;
+    border-radius: 20px;
+    font-size: 1.2rem;
+    font-weight: 500;
+    transition: all 0.3s ease;
+}
+.social-links a:hover {
+    background-color: #9c4dcc;      
+    transform: translateY(-3px);
+}
+.copyright {
+    margin-top: 25px;
+    color: #656262;                
+    font-size: 0.9rem;
+    text-align: center;
+}
+
+/*------------------- Responsive -------------------*/
+@media screen and (max-width: 700px) {
+    .content-container {
+        flex-direction: column;   
+    }
+    nav {
+        flex-direction: column;    
+        gap: 15px;
+        padding: 20px;
+        text-align: center;
+    }
+    nav ul {
+        flex-direction: column;    
+        gap: 12px;
+        width: 100%;
+        padding: 0;
+    }
+    .card-grid {
+        grid-template-columns: 1fr;
+    }
+}
